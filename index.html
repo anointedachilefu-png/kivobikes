@@ -1,139 +1,166 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>KIVOBIKES | Surron Bikes $100</title><meta name="robots" content="noai,noimageai"><link rel="icon" href="logo.png">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIVOBIKES | Surron Bikes $100</title><meta name="description" content="Surron Light Bee X, Ultra Bee and Storm Bee $100. Next-day delivery worldwide.">
+<meta name="robots" content="noai,noimageai"><link rel="icon" href="logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial}html{scroll-behavior:smooth}html,body{max-width:100vw;overflow-x:hidden}body{color:#111;user-select:none}a{text-decoration:none;color:inherit}img{display:block;max-width:100%}
-.wrap{max-width:1100px;margin:auto;padding:0 16px}.btn{display:flex;justify-content:center;align-items:center;gap:8px;background:#e10600;color:#fff;font-weight:900;padding:16px 22px;border-radius:999px;border:0;cursor:pointer;width:100%;font-size:16px;animation:pulse 1.8s infinite}
-.btn2{display:flex;justify-content:center;align-items:center;gap:8px;border:2px solid #111;font-weight:800;padding:14px 22px;border-radius:999px;background:#fff;cursor:pointer;width:100%}
-.wa{background:#25D366!important;color:#fff!important;border-color:#25D366!important}.wi{width:20px;height:20px;flex:none}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-#opening{position:fixed;inset:0;z-index:200;background:#0b0b0b;color:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
-#door{position:absolute;inset:0;background:repeating-linear-gradient(#2b2b2b 0 54px,#171717 54px 58px);transition:transform 2.2s ease-in-out;z-index:2}
-#opening.open #door{transform:translateY(-100%)}
-.openIn{position:relative;z-index:1;text-align:center;padding:20px;width:100%}
-.openIn img{width:min(340px,86vw);margin:auto;background:#fff;border-radius:18px;padding:10px;animation:drop .8s ease}
-@keyframes drop{from{transform:translateY(-60px);opacity:0}to{transform:none;opacity:1}}
-.openIn h2{font-size:28px;font-weight:900;margin-top:18px}.openIn p{color:#ddd;margin-top:8px}
-#skip{position:absolute;right:16px;bottom:20px;z-index:3;background:#fff;color:#111;border:0;font-weight:900;padding:13px 20px;border-radius:999px}
-#soundHint{position:absolute;left:16px;bottom:20px;z-index:3;color:#fff;font-weight:700;font-size:13px;background:#ffffff22;padding:11px 14px;border-radius:999px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial}html,body{width:100%;max-width:100%;overflow-x:hidden}body{color:#111;user-select:none}
+a{text-decoration:none;color:inherit}img{display:block;max-width:100%}.wrap{width:100%;max-width:1100px;margin:auto;padding:0 16px}
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;background:#e10600;color:#fff;font-weight:900;padding:15px 22px;border-radius:999px;border:0;cursor:pointer;white-space:nowrap}
+.wa{background:#25D366}.wi{width:21px;height:21px;flex:none}
+#garage{position:fixed;inset:0;z-index:200;background:#0b0b0b;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;transition:transform .9s ease}
+#garage.open{transform:translateY(-100%)}
+#garage .door{position:absolute;inset:0;background:repeating-linear-gradient(#1c1c1c 0 54px,#111 54px 58px);opacity:.9}
+#garage>*{position:relative;z-index:2}#garage img{height:64px;width:auto;max-width:240px;object-fit:contain;filter:brightness(0) invert(1)}
+#garage h2{font-size:32px;font-weight:900;margin-top:18px}#garage p{color:#ccc;margin-top:8px}
+#skip{position:absolute;top:16px;right:16px;background:#ffffff22;color:#fff;border:1px solid #ffffff55;padding:9px 16px;border-radius:999px;font-weight:800;cursor:pointer;z-index:3}
 .top{background:#e10600;color:#fff;overflow:hidden;padding:9px 0;font-weight:700;font-size:13px}.mq{display:flex;gap:36px;white-space:nowrap;width:max-content;animation:m 16s linear infinite}@keyframes m{to{transform:translateX(-50%)}}
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eee}.nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0;gap:10px}
-.logo{height:34px;max-width:155px;object-fit:contain}.menu{display:flex;gap:24px;font-weight:700;align-items:center}
-.burger{display:none;background:#111;color:#fff;border:0;width:44px;height:44px;border-radius:12px;font-size:21px}
+.logo{height:34px;width:auto;max-width:150px;object-fit:contain}.menu{display:flex;gap:24px;font-weight:700;align-items:center}
+.burger{display:none;background:#111;border:0;width:44px;height:44px;border-radius:12px;flex:none}
 #drawer{position:fixed;top:0;right:0;height:100dvh;width:min(320px,86vw);background:#fff;z-index:90;transform:translateX(105%);transition:.3s;padding:20px;display:flex;flex-direction:column;box-shadow:-15px 0 40px #0003}
 #drawer.show{transform:none}#drawer nav{display:grid;gap:6px;margin-top:22px}#drawer nav a{font-weight:800;padding:14px;border-radius:14px;background:#fafafa}
-.hero{position:relative;overflow:hidden;background:#fff;padding:34px 0 42px}
+.hero{position:relative;overflow:hidden;background:#fafafa;padding:34px 0 44px}
 .lights{display:flex;justify-content:space-between;position:absolute;top:6px;left:8px;right:8px;pointer-events:none;z-index:3}
-.lights i{width:11px;height:11px;border-radius:50%;animation:blink 1s infinite alternate}
-.lights i:nth-child(3n+1){background:#e10600;box-shadow:0 0 14px #e10600}.lights i:nth-child(3n+2){background:#16a34a;box-shadow:0 0 14px #16a34a;animation-delay:.3s}.lights i:nth-child(3n){background:#f59e0b;box-shadow:0 0 14px #f59e0b;animation-delay:.6s}
+.lights i{width:10px;height:10px;border-radius:50%;animation:blink 1s infinite alternate;flex:none}
+.lights i:nth-child(3n+1){background:#e10600;box-shadow:0 0 12px #e10600}.lights i:nth-child(3n+2){background:#16a34a;box-shadow:0 0 12px #16a34a;animation-delay:.3s}.lights i:nth-child(3n){background:#f59e0b;box-shadow:0 0 12px #f59e0b;animation-delay:.6s}
 @keyframes blink{from{opacity:.35}to{opacity:1}}
-#snow{position:absolute;inset:0;pointer-events:none;z-index:2}
-.heroGrid{position:relative;z-index:4;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
-.badge{display:inline-block;background:#fff1f0;color:#e10600;font-weight:900;font-size:12px;padding:8px 13px;border-radius:999px;animation:wig 2s infinite}
-@keyframes wig{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1deg)}}
-h1{font-size:48px;line-height:1.03;font-weight:900;margin-top:14px}h1 span{color:#e10600}
-.sub{color:#666;line-height:1.65;margin-top:13px}.old{text-decoration:line-through;color:#999;font-size:18px}
-.price{font-size:46px;font-weight:900;color:#e10600;animation:pop 1.6s infinite}@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
-.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0;max-width:420px}
-.count div{background:#111;color:#fff;border-radius:14px;padding:11px 4px;text-align:center}.count b{font-size:21px;display:block}.count small{font-size:10px;color:#ccc;text-transform:uppercase}
-.buttons{display:grid;gap:11px;max-width:440px}.heroImg{border-radius:24px;overflow:hidden;border:1px solid #eee;animation:ride 1s ease}
-@keyframes ride{from{transform:translateX(70px);opacity:0}to{transform:none;opacity:1}}
-.heroImg img{width:100%;height:430px;object-fit:cover}
-.sec{padding:46px 0}h2.title{font-size:34px;font-weight:900}h2.title:after{content:"";display:block;height:5px;width:72px;background:#e10600;border-radius:99px;margin-top:10px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
-.card{border:1px solid #eee;border-radius:22px;overflow:hidden;background:#fff;transition:.3s}.card:active{transform:translateY(-4px)}
-.card .im img{height:235px;width:100%;object-fit:contain;padding:14px;transition:.4s}.card:active .im img{transform:scale(1.05)}
-.cb{padding:22px}.cardPrice{font-size:30px;font-weight:900;color:#e10600}.stock{color:#16a34a;font-weight:800;font-size:13px;margin-top:11px}
-.dot{display:inline-block;width:9px;height:9px;background:#16a34a;border-radius:50%;animation:blink .8s infinite alternate}
-.reveal{opacity:0;transform:translateY(34px);transition:.7s}.reveal.show{opacity:1;transform:none}
-.delivery{background:#111;color:#fff}.delivery h2.title{color:#fff}
-.road{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px;position:relative}
-.step{background:#1c1c1c;border:1px solid #333;border-radius:20px;padding:24px;text-align:center}.step .ic{font-size:42px;animation:bounce 1.6s infinite}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-.step p{color:#bbb;margin-top:8px;line-height:1.6}
-.gallery{border-radius:24px;overflow:hidden;margin-top:26px}.gallery img{width:100%;height:430px;object-fit:cover;animation:zoom 9s infinite alternate}
-@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.07)}}
-.reviews{display:flex;gap:16px;overflow-x:auto;padding:26px 2px 8px;scroll-snap-type:x mandatory}
-.review{min-width:min(320px,84vw);scroll-snap-align:start;border:1px solid #eee;border-radius:20px;padding:22px;background:#fff}
-.stars{color:#f59e0b;letter-spacing:2px}.review p{color:#444;line-height:1.65;margin-top:10px}
-details{border:1px solid #eee;border-radius:16px;padding:17px;margin-top:12px;background:#fff}summary{font-weight:900;cursor:pointer}details p{color:#666;line-height:1.65;margin-top:10px}
-footer{border-top:1px solid #eee;padding:38px 0 96px;text-align:center}footer .logo{height:48px;max-width:200px;margin:auto}
-footer p{display:flex;justify-content:center;align-items:center;gap:7px;white-space:nowrap;flex-wrap:wrap}
-.float{position:fixed;right:15px;bottom:15px;z-index:60;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 #25d36688;animation:ring 1.8s infinite}
-@keyframes ring{70%{box-shadow:0 0 0 16px transparent}100%{box-shadow:0 0 0 0 transparent}}.float img{width:32px}
-.ov{display:none;position:fixed;inset:0;z-index:120;background:#0009;overflow-y:auto;padding:16px}.ov.show{display:block}
-.doc{background:#fff;max-width:740px;margin:22px auto;border-radius:18px;padding:26px 22px;position:relative}.doc .logo{height:50px;max-width:210px}
-.doc h2{font-size:25px;font-weight:900;margin-top:16px}.doc h3{margin:18px 0 7px}.doc p,.doc li{color:#333;line-height:1.7;font-size:15px}.doc ul{padding-left:20px}
-.x{position:absolute;top:15px;right:15px;background:#fff1f0;color:#e10600;border:0;width:42px;height:42px;border-radius:50%;font-weight:900}
-.doc table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}.doc td{border:1px solid #e5e5e5;padding:10px}.doc td:first-child{font-weight:700;width:42%;background:#fafafa}
-@media(max-width:800px){.menu{display:none}.burger{display:block}.heroGrid,.grid,.road{grid-template-columns:minmax(0,1fr)}h1{font-size:38px}.heroImg img{height:270px}.gallery img{height:260px}.count{max-width:none}.buttons{max-width:none}h2.title{font-size:30px}}
+.snow{position:absolute;top:-10px;background:#fff;border-radius:50%;pointer-events:none;animation:fall linear infinite;z-index:2;box-shadow:0 0 4px #0002}
+@keyframes fall{to{transform:translateY(560px) translateX(30px)}}
+.heroGrid{position:relative;z-index:4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+.badge{background:#fff1f0;color:#e10600;font-weight:900;font-size:12px;padding:7px 12px;border-radius:999px;display:inline-block}
+h1{font-size:44px;font-weight:900;line-height:1.08;margin-top:14px}h1 span{color:#e10600}
+.sub{color:#666;margin-top:12px;line-height:1.65}
+.priceRow{display:flex;align-items:center;gap:13px;margin-top:16px;flex-wrap:wrap}.old{text-decoration:line-through;color:#999}.price{font-size:42px;font-weight:900;color:#e10600}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:18px;max-width:430px}
+.count div{background:#111;color:#fff;border-radius:14px;text-align:center;padding:11px 4px;min-width:0}.count b{font-size:20px;display:block}.count span{font-size:11px;color:#bbb}
+.heroBtns{display:grid;gap:11px;margin-top:20px;max-width:430px}
+.heroImg{width:100%;height:420px;object-fit:contain;animation:float 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.sec{padding:42px 0}h2{font-size:29px;font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}
+.card{border:1px solid #eee;border-radius:22px;overflow:hidden;background:#fff;min-width:0}
+.card .im img{width:100%;height:220px;object-fit:contain;padding:14px}
+.cb{padding:20px}.old2{text-decoration:line-through;color:#999;font-size:14px}.price2{font-size:29px;font-weight:900;color:#e10600}
+.buyRow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:15px}
+.stock{color:#16a34a;font-weight:800;font-size:13px;margin-top:12px;display:flex;align-items:center;gap:7px}
+.dot{width:9px;height:9px;background:#16a34a;border-radius:50%;flex:none;animation:blink .8s infinite alternate}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.step{border:1px solid #eee;border-radius:20px;padding:24px 18px;text-align:center;min-width:0}
+.step svg{width:42px;height:42px;stroke:#e10600;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin:auto}
+.step h3{font-weight:900;margin-top:13px}.step p{color:#666;font-size:14px;line-height:1.6;margin-top:7px}
+.gallery{width:100%;height:430px;object-fit:cover;border-radius:24px;margin-top:24px}
+.review{border:1px solid #eee;border-radius:20px;padding:22px;min-width:0}
+.stars{display:flex;gap:2px}.stars svg{width:19px;height:19px;fill:#f59e0b}
+.review p{color:#444;line-height:1.65;margin-top:12px}.review b{display:block;margin-top:12px}
+.faq{border:1px solid #eee;border-radius:16px;padding:18px;margin-top:12px}.faq b{display:block}.faq p{color:#666;line-height:1.6;margin-top:6px}
+.docBtns{display:grid;gap:11px;max-width:440px;margin:26px auto 0}
+.btn2{display:flex;justify-content:center;align-items:center;border:2px solid #111;font-weight:800;padding:14px 20px;border-radius:999px;background:#fff;cursor:pointer;width:100%}
+.reveal{opacity:0;transform:translateY(26px);transition:.65s}.reveal.show{opacity:1;transform:none}
+footer{border-top:1px solid #eee;padding:38px 0 96px;text-align:center}footer .logo{height:46px;max-width:190px;margin:auto}
+footer p{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap}
+.float{position:fixed;right:15px;bottom:15px;z-index:60;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;animation:ring 1.8s infinite}
+@keyframes ring{70%{box-shadow:0 0 0 15px transparent}100%{box-shadow:0 0 0 0 transparent}}.float img{width:32px}
+.ov{display:none;position:fixed;inset:0;z-index:120;background:#0009;overflow-y:auto;padding:14px}.ov.show{display:block}
+.doc{background:#fff;max-width:740px;margin:18px auto;border-radius:18px;padding:24px 18px;position:relative}.doc .logo{height:48px;max-width:200px}
+.doc h2{font-size:24px}.doc h3{margin:18px 0 7px}.doc p,.doc li{color:#333;line-height:1.7;font-size:15px}.doc ul{padding-left:20px}
+.x{position:absolute;top:14px;right:14px;background:#fff1f0;color:#e10600;border:0;width:42px;height:42px;border-radius:50%;font-weight:900}
+.doc table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}.doc td{border:1px solid #e5e5e5;padding:10px;word-break:break-word}.doc td:first-child{font-weight:700;width:40%;background:#fafafa}
+@media(max-width:800px){.menu,.order{display:none}.burger{display:flex;align-items:center;justify-content:center}.heroGrid,.grid,.steps{grid-template-columns:minmax(0,1fr)}h1{font-size:34px}.heroImg{height:290px}.gallery{height:280px}.card .im img{height:205px}}
+@media(max-width:380px){.buyRow{flex-direction:column;align-items:stretch}.buyRow .btn{width:100%}h1{font-size:31px}}
 </style></head><body>
 
-<div id="opening"><div class="openIn"><img src="logo.png"><h2>Christmas Sale 🎄</h2><p>Surron Bikes — $100</p></div><div id="door"></div><span id="soundHint">🔊 Tap for sound</span><button id="skip" onclick="closeOpening()">Skip ›</button></div>
+<div id="garage"><div class="door"></div><button id="skip" onclick="openGarage(false)">Skip</button>
+<img src="logo.png" alt="KIVOBIKES"><h2>Christmas Sale</h2><p>Surron Bikes - $100</p>
+<button class="btn" style="margin-top:22px" onclick="openGarage(true)">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+Tap to Open</button></div>
 
-<div class="top"><div class="mq"><span>NEXT DAY DELIVERY WORLDWIDE</span><span>🎄 CHRISTMAS SALE - ALL SURRON $100</span><span>PAY ON WHATSAPP</span><span>NEXT DAY DELIVERY WORLDWIDE</span><span>🎄 CHRISTMAS SALE - ALL SURRON $100</span><span>PAY ON WHATSAPP</span></div></div>
+<div class="top"><div class="mq"><span>NEXT DAY DELIVERY WORLDWIDE</span><span>CHRISTMAS SALE - ALL SURRON $100</span><span>PAY ON WHATSAPP</span><span>NEXT DAY DELIVERY WORLDWIDE</span><span>CHRISTMAS SALE - ALL SURRON $100</span><span>PAY ON WHATSAPP</span></div></div>
 
-<header><div class="wrap nav"><a href="index.html"><img class="logo" src="logo.png"></a>
+<header><div class="wrap nav"><a href="index.html"><img class="logo" src="logo.png" alt="KIVOBIKES"></a>
 <nav class="menu"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="lightbee.html">Light Bee</a><a href="ultrabee.html">Ultra Bee</a><a href="stormbee.html">Storm Bee</a><a href="https://www.tiktok.com/@kivobikes" target="_blank">TikTok</a></nav>
-<button class="burger" onclick="toggleMenu()">&#9776;</button></div></header>
+<a class="btn order" href="shop.html">Order - $100</a>
+<button class="burger" onclick="toggleMenu()" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
 
-<aside id="drawer"><button class="x" style="position:static;align-self:flex-end" onclick="toggleMenu()">X</button><img src="logo.png" style="height:42px;object-fit:contain;object-position:left">
+<aside id="drawer"><button class="x" style="position:static;align-self:flex-end" onclick="toggleMenu()">X</button>
+<img src="logo.png" style="height:42px;width:auto;object-fit:contain;object-position:left" alt="KIVOBIKES">
 <nav><a href="index.html">Home</a><a href="shop.html">Shop All Bikes</a><a href="lightbee.html">Light Bee X - $100</a><a href="ultrabee.html">Ultra Bee - $100</a><a href="stormbee.html">Storm Bee - $100</a>
 <a href="https://www.tiktok.com/@kivobikes" target="_blank">TikTok @kivobikes</a>
 <a href="#" onclick="toggleMenu();openDoc('wDoc');return false">Warranty Document</a><a href="#" onclick="toggleMenu();openDoc('iDoc');return false">Inspection Sheet</a></nav>
-<button class="btn wa" style="margin-top:auto;animation:none" onclick="chatWA('Hello KIVOBIKES, I want to buy a Surron for $100')"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/ffffff"> Chat on WhatsApp</button></aside>
+<button class="btn wa" style="margin-top:auto;width:100%" onclick="chatWA('Hello KIVOBIKES, I want to buy a Surron for $100')"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/ffffff" alt=""> Chat on WhatsApp</button></aside>
 
-<section class="hero"><div class="lights" id="lights"></div><canvas id="snow"></canvas>
-<div class="wrap heroGrid"><div>
-<span class="badge">🎄 CHRISTMAS SALE</span>
-<h1>Surron Bikes<br><span>Only $100</span></h1>
+<section class="hero" id="hero"><div class="lights" id="lights"></div><div class="wrap heroGrid">
+<div><span class="badge">CHRISTMAS SALE</span><h1>Surron Bikes<br><span>Only $100</span></h1>
 <p class="sub">Light Bee X, Ultra Bee and Storm Bee in stock. Battery, charger and tool kit included. Next-day delivery worldwide.</p>
-<p style="margin-top:16px"><span class="old">$4,499</span></p><p class="price">$100</p>
-<div class="count"><div><b id="d">00</b><small>Days</small></div><div><b id="h">00</b><small>Hours</small></div><div><b id="m">00</b><small>Mins</small></div><div><b id="s">00</b><small>Secs</small></div></div>
-<div class="buttons"><a class="btn" href="shop.html">Shop Bikes - $100</a>
-<button class="btn2 wa" onclick="chatWA('Hello KIVOBIKES, I want to buy a Surron for $100')"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/ffffff"> Chat on WhatsApp</button></div>
-</div><div class="heroImg"><img src="hero.jpg"></div></div></section>
+<div class="priceRow"><span class="old">$4,499</span><span class="price">$100</span></div>
+<div class="count"><div><b id="d">00</b><span>Days</span></div><div><b id="h">00</b><span>Hours</span></div><div><b id="mi">00</b><span>Mins</span></div><div><b id="s">00</b><span>Secs</span></div></div>
+<div class="heroBtns"><a class="btn" href="shop.html">Shop Bikes - $100</a>
+<button class="btn wa" onclick="chatWA('Hello KIVOBIKES, I want to buy a Surron for $100')"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/ffffff" alt=""> Buy on WhatsApp</button></div></div>
+<img class="heroImg" src="hero.jpg" alt="Surron bike">
+</div></section>
 
-<section class="sec"><div class="wrap"><h2 class="title reveal">Shop Bikes</h2><div class="grid">
-<article class="card reveal"><a href="lightbee.html"><div class="im"><img src="lightbee.jpg"></div></a><div class="cb"><span class="badge">CHRISTMAS SALE</span><h3 style="font-size:21px;font-weight:900;margin-top:12px">Surron Light Bee X</h3><p style="color:#666;font-size:14px;margin-top:6px">75km/h - 100km range</p><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px"><div><span class="old" style="font-size:14px">$4,499</span><p class="cardPrice">$100</p></div><a class="btn" style="width:auto;animation:none;padding:13px 20px" href="lightbee.html">View Bike</a></div><p class="stock"><span class="dot"></span> In stock - next day delivery</p></div></article>
-<article class="card reveal"><a href="ultrabee.html"><div class="im"><img src="ultrabee.jpg"></div></a><div class="cb"><span class="badge">CHRISTMAS SALE</span><h3 style="font-size:21px;font-weight:900;margin-top:12px">Surron Ultra Bee</h3><p style="color:#666;font-size:14px;margin-top:6px">90km/h - 140km range</p><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px"><div><span class="old" style="font-size:14px">$4,499</span><p class="cardPrice">$100</p></div><a class="btn" style="width:auto;animation:none;padding:13px 20px" href="ultrabee.html">View Bike</a></div><p class="stock"><span class="dot"></span> In stock - next day delivery</p></div></article>
-<article class="card reveal"><a href="stormbee.html"><div class="im"><img src="stormbee.jpg"></div></a><div class="cb"><span class="badge">CHRISTMAS SALE</span><h3 style="font-size:21px;font-weight:900;margin-top:12px">Surron Storm Bee</h3><p style="color:#666;font-size:14px;margin-top:6px">110km/h - Full-size</p><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px"><div><span class="old" style="font-size:14px">$4,499</span><p class="cardPrice">$100</p></div><a class="btn" style="width:auto;animation:none;padding:13px 20px" href="stormbee.html">View Bike</a></div><p class="stock"><span class="dot"></span> In stock - next day delivery</p></div></article>
+<section class="sec"><div class="wrap"><h2>Shop Bikes</h2><div class="grid">
+
+<article class="card reveal"><a href="lightbee.html"><div class="im"><img src="lightbee.jpg" onerror="this.onerror=null;this.src='hero.jpg'" alt="Surron Light Bee X"></div></a><div class="cb">
+<span class="badge">CHRISTMAS SALE</span><h3 style="font-size:21px;font-weight:900;margin-top:12px">Surron Light Bee X</h3>
+<p style="color:#666;font-size:14px;margin-top:6px">75km/h - 100km range</p>
+<div class="buyRow"><div><span class="old2">$4,499</span><p class="price2">$100</p></div><a class="btn" href="lightbee.html">View Bike</a></div>
+<p class="stock"><span class="dot"></span>In stock - next day delivery</p></div></article>
+
+<article class="card reveal"><a href="ultrabee.html"><div class="im"><img src="ultrabee.jpg" onerror="this.onerror=null;this.src='hero.jpg'" alt="Surron Ultra Bee"></div></a><div class="cb">
+<span class="badge">CHRISTMAS SALE</span><h3 style="font-size:21px;font-weight:900;margin-top:12px">Surron Ultra Bee</h3>
+<p style="color:#666;font-size:14px;margin-top:6px">90km/h - 140km range</p>
+<div class="buyRow"><div><span class="old2">$4,499</span><p class="price2">$100</p></div><a class="btn" href="ultrabee.html">View Bike</a></div>
+<p class="stock"><span class="dot"></span>In stock - next day delivery</p></div></article>
+
+<article class="card reveal"><a href="stormbee.html"><div class="im"><img src="stormbee.jpg" onerror="this.onerror=null;this.src='hero.jpg'" alt="Surron Storm Bee"></div></a><div class="cb">
+<span class="badge">CHRISTMAS SALE</span><h3 style="font-size:21px;font-weight:900;margin-top:12px">Surron Storm Bee</h3>
+<p style="color:#666;font-size:14px;margin-top:6px">110km/h - Full-size</p>
+<div class="buyRow"><div><span class="old2">$4,499</span><p class="price2">$100</p></div><a class="btn" href="stormbee.html">View Bike</a></div>
+<p class="stock"><span class="dot"></span>In stock - next day delivery</p></div></article>
 </div></div></section>
 
-<section class="sec delivery"><div class="wrap"><h2 class="title reveal">How Delivery Works</h2><div class="road">
-<div class="step reveal"><div class="ic">📦</div><h3 style="margin-top:12px">1. Packing</h3><p>We pack your bike, battery, charger and tool kit. Packing video sent on WhatsApp.</p></div>
-<div class="step reveal"><div class="ic">🏍️</div><h3 style="margin-top:12px">2. Shipped</h3><p>Tracking number sent same day. Bike is on the road to you.</p></div>
-<div class="step reveal"><div class="ic">🏠</div><h3 style="margin-top:12px">3. Delivered Tomorrow</h3><p>Next-day delivery worldwide. Rider calls you before arrival.</p></div>
+<section class="sec" style="background:#fafafa"><div class="wrap"><h2>How Delivery Works</h2><div class="steps">
+<div class="step reveal"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg><h3>1. Packing</h3><p>We pack your bike, battery, charger and tool kit. Packing video sent on WhatsApp.</p></div>
+<div class="step reveal"><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><h3>2. Shipped</h3><p>Tracking number sent same day. Bike is on the road to you.</p></div>
+<div class="step reveal"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg><h3>3. Delivered Tomorrow</h3><p>Next-day delivery worldwide. Rider calls you before arrival.</p></div>
 </div></div></section>
 
-<section class="sec"><div class="wrap"><h2 class="title reveal">In The Shop</h2><div class="gallery reveal"><img src="gallery.jpg"></div>
-<h2 class="title reveal" style="margin-top:48px">Riders Say</h2><div class="reviews">
-<div class="review"><div class="stars">★★★★★</div><p>"Bike arrived next day, exactly like the video. Battery and charger inside."</p><b style="display:block;margin-top:12px">Light Bee X buyer</b></div>
-<div class="review"><div class="stars">★★★★★</div><p>"They sent packing video and tracking on WhatsApp. No stress."</p><b style="display:block;margin-top:12px">Ultra Bee buyer</b></div>
-<div class="review"><div class="stars">★★★★★</div><p>"Storm Bee is fast. Christmas price was real, paid $100."</p><b style="display:block;margin-top:12px">Storm Bee buyer</b></div>
-</div>
-<h2 class="title reveal" style="margin-top:42px">Questions</h2>
-<details><summary>How do I pay?</summary><p>Choose your bike, fill checkout, WhatsApp opens with your order. We send payment details there.</p></details>
-<details><summary>How fast is delivery?</summary><p>Next-day delivery worldwide after payment confirmation.</p></details>
-<details><summary>What is included?</summary><p>Bike, battery, charger, tool kit, warranty document and inspection sheet.</p></details>
-<div style="display:grid;gap:11px;max-width:440px;margin:32px auto 0">
-<button class="btn" style="animation:none" onclick="openDoc('wDoc')">Warranty Document</button>
+<section class="sec"><div class="wrap"><h2>In The Shop</h2>
+<img class="gallery reveal" src="gallery.jpg" alt="KIVOBIKES shop"></div></section>
+
+<section class="sec" style="background:#fafafa"><div class="wrap"><h2>Riders Say</h2><div class="grid" id="reviews"></div></div></section>
+
+<section class="sec"><div class="wrap"><h2>Questions</h2>
+<div class="faq"><b>How do I pay?</b><p>Choose your bike, fill checkout, WhatsApp opens with your order. We send payment details there.</p></div>
+<div class="faq"><b>How fast is delivery?</b><p>Next-day delivery worldwide after payment confirmation.</p></div>
+<div class="faq"><b>What is included?</b><p>Bike, battery, charger, tool kit, warranty document and inspection sheet.</p></div>
+<div class="docBtns"><button class="btn" onclick="openDoc('wDoc')">Warranty Document</button>
 <button class="btn2" onclick="openDoc('iDoc')">Inspection Sheet</button></div>
 </div></section>
 
-<footer><div class="wrap"><img class="logo" src="logo.png">
-<p style="margin-top:15px;font-weight:800;color:#128C4B"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/128C4B"><span>+1 334 789 0592</span></p>
+<footer><div class="wrap"><img class="logo" src="logo.png" alt="KIVOBIKES">
+<p style="margin-top:15px;font-weight:800;color:#128C4B"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/128C4B" alt=""><span>+1 334 789 0592</span></p>
 <p style="color:#666;margin-top:8px">Email: kivobikes@gmail.com</p>
-<p style="margin-top:12px"><a href="https://www.tiktok.com/@kivobikes" target="_blank" style="font-weight:900">TikTok @kivobikes</a></p>
+<p style="margin-top:12px"><a href="https://www.tiktok.com/@kivobikes" target="_blank" style="font-weight:900;display:inline-flex;align-items:center;gap:7px"><img class="wi" src="https://cdn.simpleicons.org/tiktok/000000" alt="">TikTok @kivobikes</a></p>
 <p style="margin-top:14px;gap:18px"><a href="#" onclick="openDoc('wDoc');return false" style="color:#e10600;font-weight:700">Warranty</a><a href="#" onclick="openDoc('iDoc');return false" style="color:#e10600;font-weight:700">Inspection</a><a href="shop.html" style="font-weight:700">Shop</a></p>
 <p style="color:#999;font-size:14px;margin-top:18px">&copy; 2026 KIVOBIKES - kivobikes.com</p></div></footer>
 
-<div class="ov" id="wDoc"><div class="doc"><button class="x" onclick="closeDoc('wDoc')">X</button><img class="logo" src="logo.png"><h2>Warranty Document</h2><p style="margin-top:8px">KIVOBIKES - kivobikes.com<br>WhatsApp: +1 334 789 0592<br>Email: kivobikes@gmail.com</p><table><tr><td>Models</td><td>Surron Light Bee X, Ultra Bee, Storm Bee</td></tr><tr><td>Price paid</td><td>$100</td></tr><tr><td>Included</td><td>Bike, battery, charger, tool kit</td></tr><tr><td>Delivery</td><td>Next day worldwide</td></tr></table><h3>Covered</h3><ul><li>Motor fault not caused by accident or misuse</li><li>Battery fault on arrival</li><li>Charger fault on arrival</li><li>Electrical fault on first check</li></ul><h3>Not covered</h3><ul><li>Accident damage</li><li>Deep water damage</li><li>Parts opened by another repairer</li><li>Normal wear</li></ul><h3>Claim</h3><p>WhatsApp +1 334 789 0592 with name, order details, photos and video of fault.</p><button class="btn" style="margin-top:20px;animation:none" onclick="closeDoc('wDoc')">Close Document</button></div></div>
+<div class="ov" id="wDoc"><div class="doc"><button class="x" onclick="closeDoc('wDoc')">X</button><img class="logo" src="logo.png" alt="KIVOBIKES"><h2>Warranty Document</h2>
+<p style="margin-top:8px">KIVOBIKES - kivobikes.com<br>WhatsApp: +1 334 789 0592<br>Email: kivobikes@gmail.com</p>
+<table><tr><td>Models</td><td>Surron Light Bee X, Ultra Bee, Storm Bee</td></tr><tr><td>Price paid</td><td>$100</td></tr><tr><td>Included</td><td>Bike, battery, charger, tool kit</td></tr><tr><td>Delivery</td><td>Next day worldwide</td></tr></table>
+<h3>Covered</h3><ul><li>Motor fault not caused by accident or misuse</li><li>Battery fault on arrival</li><li>Charger fault on arrival</li><li>Electrical fault on first check</li></ul>
+<h3>Not covered</h3><ul><li>Accident damage</li><li>Deep water damage</li><li>Parts opened by another repairer</li><li>Normal wear</li></ul>
+<h3>Claim</h3><p>WhatsApp +1 334 789 0592 with name, order details, photos and video of fault.</p>
+<button class="btn" style="width:100%;margin-top:20px" onclick="closeDoc('wDoc')">Close Document</button></div></div>
 
-<div class="ov" id="iDoc"><div class="doc"><button class="x" onclick="closeDoc('iDoc')">X</button><img class="logo" src="logo.png"><h2>Inspection Sheet</h2><p style="margin-top:8px">Every KIVOBIKES bike is checked before dispatch.</p><table><tr><td>Battery</td><td>Checked</td></tr><tr><td>Motor and throttle</td><td>Checked</td></tr><tr><td>Brakes</td><td>Checked</td></tr><tr><td>Tyres and wheels</td><td>Checked</td></tr><tr><td>Chain</td><td>Checked</td></tr><tr><td>Lights and display</td><td>Checked</td></tr><tr><td>Charger</td><td>Included, checked</td></tr><tr><td>Tool kit</td><td>Included</td></tr><tr><td>Frame</td><td>Checked</td></tr></table><h3>Result</h3><p>Passed. Ready for dispatch. Tracking sent on WhatsApp.</p><button class="btn" style="margin-top:20px;animation:none" onclick="closeDoc('iDoc')">Close Document</button></div></div>
+<div class="ov" id="iDoc"><div class="doc"><button class="x" onclick="closeDoc('iDoc')">X</button><img class="logo" src="logo.png" alt="KIVOBIKES"><h2>Inspection Sheet</h2>
+<p style="margin-top:8px">Every KIVOBIKES bike is checked before dispatch.</p>
+<table><tr><td>Battery</td><td>Checked</td></tr><tr><td>Motor and throttle</td><td>Checked</td></tr><tr><td>Brakes</td><td>Checked</td></tr><tr><td>Tyres and wheels</td><td>Checked</td></tr><tr><td>Chain</td><td>Checked</td></tr><tr><td>Lights and display</td><td>Checked</td></tr><tr><td>Charger</td><td>Included, checked</td></tr><tr><td>Tool kit</td><td>Included</td></tr><tr><td>Frame</td><td>Checked</td></tr></table>
+<h3>Result</h3><p>Passed. Ready for dispatch. Tracking sent on WhatsApp.</p>
+<button class="btn" style="width:100%;margin-top:20px" onclick="closeDoc('iDoc')">Close Document</button></div></div>
 
-<a class="float" href="#" onclick="chatWA('Hello KIVOBIKES, I need help');return false"><img src="https://cdn.simpleicons.org/whatsapp/ffffff"></a>
-
+<a class="float" href="#" onclick="chatWA('Hello KIVOBIKES, I need help');return false"><img src="https://cdn.simpleicons.org/whatsapp/ffffff" alt="WhatsApp"></a>
 <script>
 const $=id=>document.getElementById(id);
 function chatWA(m){window.open("https://wa.me/13347890592?text="+encodeURIComponent(m),"_blank")}
@@ -142,33 +169,28 @@ function openDoc(id){$(id).classList.add("show");document.body.style.overflow="h
 function closeDoc(id){$(id).classList.remove("show");document.body.style.overflow=""}
 document.querySelectorAll(".ov").forEach(e=>e.onclick=v=>{if(v.target===e)closeDoc(e.id)});
 ["contextmenu","copy","cut","selectstart"].forEach(ev=>document.addEventListener(ev,e=>{if(!e.target.closest(".doc"))e.preventDefault()}));
-for(let i=0;i<24;i++){const el=document.createElement("i");$("lights").appendChild(el)}
+for(let i=0;i<18;i++)$("lights").appendChild(document.createElement("i"));
+for(let i=0;i<36;i++){let s=document.createElement("i");s.className="snow";let z=3+Math.random()*5;
+s.style.cssText="left:"+Math.random()*100+"%;width:"+z+"px;height:"+z+"px;animation-duration:"+(3+Math.random()*4)+"s;animation-delay:-"+Math.random()*5+"s;opacity:"+(.5+Math.random()*.5);
+$("hero").appendChild(s)}
 let opened=false;
-function closeOpening(){if(opened)return;opened=true;$("opening").style.display="none"}
-setTimeout(()=>$("opening").classList.add("open"),500);
-setTimeout(closeOpening,3200);
-$("opening").addEventListener("click",e=>{
- if(e.target.id==="skip")return;
- try{const ctx=new(window.AudioContext||window.webkitAudioContext)();
- const o=ctx.createOscillator(),g=ctx.createGain();o.type="sawtooth";
- o.frequency.setValueAtTime(70,ctx.currentTime);o.frequency.linearRampToValueAtTime(180,ctx.currentTime+.7);
- g.gain.setValueAtTime(.08,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.9);
- o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.9);}catch(err){}
- $("soundHint").textContent="🔊 Sound on";
-});
-const end=new Date("2027-01-01T00:00:00");
-setInterval(()=>{let t=Math.max(0,end-new Date());
- $("d").textContent=String(Math.floor(t/864e5)).padStart(2,"0");
- $("h").textContent=String(Math.floor(t/36e5)%24).padStart(2,"0");
- $("m").textContent=String(Math.floor(t/6e4)%60).padStart(2,"0");
- $("s").textContent=String(Math.floor(t/1e3)%60).padStart(2,"0");},1000);
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show")}),{threshold:.12});
+function openGarage(sound){if(opened)return;opened=true;
+if(sound){try{let a=new(window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();
+o.type="sawtooth";o.frequency.setValueAtTime(70,a.currentTime);o.frequency.exponentialRampToValueAtTime(220,a.currentTime+.7);
+g.gain.setValueAtTime(.12,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.9);
+o.connect(g);g.connect(a.destination);o.start();o.stop(a.currentTime+.9)}catch(e){}}
+$("garage").classList.add("open");setTimeout(()=>$("garage").remove(),1000)}
+setTimeout(()=>openGarage(false),3000);
+const star=[STRIPPED 110 bytes].repeat(5);
+[["Bike arrived next day, exactly like the video. Battery and charger inside.","Light Bee X buyer"],
+["They sent packing video and tracking on WhatsApp. No stress.","Ultra Bee buyer"],
+["Storm Bee is fast. Christmas price was real, paid $100.","Storm Bee buyer"]]
+.forEach(r=>{let d=document.createElement("div");d.className="review reveal";
+d.innerHTML='<div class="stars">'+star+'</div><p>"'+r[0]+'"</p><b>'+r[1]+'</b>';$("reviews").appendChild(d)});
+function tick(){let end=new Date(new Date().getFullYear(),11,26),now=new Date();if(now>end)end=new Date(now.getFullYear()+1,11,26);
+let t=Math.max(0,end-now),p=n=>String(n).padStart(2,"0");
+$("d").textContent=p(Math.floor(t/864e5));$("h").textContent=p(Math.floor(t/36e5)%24);$("mi").textContent=p(Math.floor(t/6e4)%60);$("s").textContent=p(Math.floor(t/1e3)%60)}
+tick();setInterval(tick,1000);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show")}),{threshold:.08});
 document.querySelectorAll(".reveal").forEach(e=>io.observe(e));
-const cv=$("snow"),cx=cv.getContext("2d");let flakes=[];
-function sizeSnow(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;
- flakes=Array.from({length:70},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:1+Math.random()*2.6,s:.5+Math.random()*1.4}))}
-sizeSnow();addEventListener("resize",sizeSnow);
-(function snow(){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle="#dbeafe";
- flakes.forEach(f=>{cx.beginPath();cx.arc(f.x,f.y,f.r,0,7);cx.fill();f.y+=f.s;f.x+=Math.sin(f.y/40)*.4;if(f.y>cv.height){f.y=-5;f.x=Math.random()*cv.width}});
- requestAnimationFrame(snow)})();
 </script></body></html>
