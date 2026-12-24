@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Checkout | KIVOBIKES</title><meta name="robots" content="noai,noimageai"><link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial}html,body{max-width:100vw;overflow-x:hidden}body{color:#111;background:#fafafa}a{text-decoration:none;color:inherit}img{display:block;max-width:100%}.wrap{max-width:1100px;margin:auto;padding:0 16px}.btn{display:flex;justify-content:center;align-items:center;gap:9px;background:#25D366;color:#fff;font-weight:900;padding:17px 22px;border-radius:999px;border:0;cursor:pointer;width:100%;font-size:17px;white-space:nowrap;animation:pulse 1.8s infinite}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}.btn:disabled{opacity:.6;animation:none}.wi{width:22px;height:22px;flex:none}.top{background:#e10600;color:#fff;overflow:hidden;padding:9px 0;font-weight:700;font-size:13px}.mq{display:flex;gap:36px;white-space:nowrap;width:max-content;animation:m 16s linear infinite}@keyframes m{to{transform:translateX(-50%)}}header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eee}.nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0;gap:10px}.logo{height:34px;max-width:155px;object-fit:contain}.menu{display:flex;gap:24px;font-weight:700;align-items:center}.burger{display:none;background:#111;color:#fff;border:0;width:44px;height:44px;border-radius:12px;font-size:21px}#drawer{position:fixed;top:0;right:0;height:100dvh;width:min(320px,86vw);background:#fff;z-index:90;transform:translateX(105%);transition:.3s;padding:20px;display:flex;flex-direction:column;box-shadow:-15px 0 40px #0003}#drawer.show{transform:none}#drawer nav{display:grid;gap:6px;margin-top:22px}#drawer nav a{font-weight:800;padding:14px;border-radius:14px;background:#fafafa}.lights{display:flex;justify-content:space-between;padding:6px 8px 0;pointer-events:none}.lights i{width:11px;height:11px;border-radius:50%;animation:blink 1s infinite alternate}.lights i:nth-child(3n+1){background:#e10600;box-shadow:0 0 14px #e10600}.lights i:nth-child(3n+2){background:#16a34a;box-shadow:0 0 14px #16a34a;animation-delay:.3s}.lights i:nth-child(3n){background:#f59e0b;box-shadow:0 0 14px #f59e0b;animation-delay:.6s}@keyframes blink{from{opacity:.35}to{opacity:1}}.sec{padding:30px 0 54px}h1{font-size:34px;font-weight:900}h1:after{content:"";display:block;height:5px;width:72px;background:#e10600;border-radius:99px;margin-top:10px}.sub{color:#666;margin-top:11px}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;margin-top:26px;align-items:start}.box{background:#fff;border:1px solid #eee;border-radius:22px;padding:24px;animation:up .7s ease}@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}.box h2{font-size:20px;font-weight:900;margin-bottom:18px}label{display:block;font-weight:800;font-size:14px;margin:16px 0 7px}input,select,textarea{width:100%;border:2px solid #e5e5e5;border-radius:14px;padding:14px;font-size:16px;background:#fff;color:#111;outline:none}input:focus,select:focus,textarea:focus{border-color:#e10600}textarea{min-height:82px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bikeImg{width:100%;height:240px;object-fit:contain;border:1px solid #eee;border-radius:18px;padding:12px;background:#fff}.line{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #eee}.line span{color:#666}.total{font-size:22px;font-weight:900}.price{color:#e10600;font-weight:900}.note{color:#666;font-size:14px;line-height:1.6;margin-top:14px;text-align:center}.delivery{background:#111;color:#fff;border-radius:18px;padding:20px 14px;text-align:center;margin-top:18px}.delivery .ic{font-size:32px;animation:bounce 1.6s infinite}@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}footer{border-top:1px solid #eee;background:#fff;padding:38px 0 40px;text-align:center}footer .logo{height:48px;max-width:200px;margin:auto}footer p{display:flex;justify-content:center;align-items:center;gap:7px;white-space:nowrap;flex-wrap:wrap}@media(max-width:800px){.menu{display:none}.burger{display:block}.layout{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}.box{padding:20px 16px}h1{font-size:31px}.bikeImg{height:210px}}</style></head><body>
+<div class="top"><div class="mq"><span>NEXT DAY DELIVERY WORLDWIDE</span><span>🎄 CHRISTMAS SALE - ALL SURRON $100</span><span>PAY ON WHATSAPP</span><span>NEXT DAY DELIVERY WORLDWIDE</span><span>🎄 CHRISTMAS SALE - ALL SURRON $100</span><span>PAY ON WHATSAPP</span></div></div>
+<header><div class="wrap nav"><a href="index.html"><img class="logo" src="logo.png"></a><nav class="menu"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="lightbee.html">Light Bee</a><a href="ultrabee.html">Ultra Bee</a><a href="stormbee.html">Storm Bee</a><a href="https://www.tiktok.com/@kivobikes" target="_blank">TikTok</a></nav><button class="burger" onclick="toggleMenu()">&#9776;</button></div></header>
+<aside id="drawer"><button onclick="toggleMenu()" style="align-self:flex-end;background:#fff1f0;color:#e10600;border:0;width:42px;height:42px;border-radius:50%;font-weight:900">X</button><img src="logo.png" style="height:42px;object-fit:contain;object-position:left"><nav><a href="index.html">Home</a><a href="shop.html">Shop All Bikes</a><a href="lightbee.html">Light Bee X - $100</a><a href="ultrabee.html">Ultra Bee - $100</a><a href="stormbee.html">Storm Bee - $100</a><a href="https://www.tiktok.com/@kivobikes" target="_blank">TikTok @kivobikes</a></nav></aside>
+<div class="lights" id="lights"></div>
+
+<section class="sec"><div class="wrap"><h1>Checkout</h1><p class="sub">🎄 Christmas Sale $100. Fill your details, payment is completed on WhatsApp.</p>
+<div class="layout">
+<form class="box" id="orderForm"><h2>Your Details</h2>
+<label>Full name *</label><input id="name" required placeholder="Your full name" autocomplete="name">
+<label>WhatsApp number *</label><input id="phone" required placeholder="+1 ..." autocomplete="tel">
+<label>Email</label><input id="email" type="email" placeholder="you@email.com" autocomplete="email">
+<div class="row"><div><label>Country *</label><input id="country" required placeholder="Country"></div><div><label>City *</label><input id="city" required placeholder="City"></div></div>
+<label>Delivery address *</label><textarea id="address" required placeholder="Street, house number, postcode"></textarea>
+<h2 style="margin-top:28px">Your Bike</h2>
+<label>Choose bike *</label><select id="bike"><option value="lightbee">Surron Light Bee X - $100</option><option value="ultrabee">Surron Ultra Bee - $100</option><option value="stormbee">Surron Storm Bee - $100</option></select>
+<div class="row"><div><label>Colour</label><select id="colour"><option>Black</option><option>White</option><option>Red / Black</option></select></div>
+<div><label>Quantity</label><select id="qty"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div></div>
+<label>Note</label><textarea id="note" placeholder="Anything we should know?"></textarea>
+<button class="btn" id="payBtn" type="submit" style="margin-top:24px"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/ffffff"> Pay on WhatsApp</button>
+<p class="note">After you tap Pay, WhatsApp opens with your order ready to send. We confirm payment and delivery there.</p></form>
+
+<aside class="box"><h2>Order Summary</h2><img class="bikeImg" id="bikeImg" src="lightbee.jpg">
+<div class="line"><span>Bike</span><b id="sumBike">Surron Light Bee X</b></div>
+<div class="line"><span>Colour</span><b id="sumColour">Black</b></div>
+<div class="line"><span>Quantity</span><b id="sumQty">1</b></div>
+<div class="line"><span>Delivery</span><b>Next day worldwide</b></div>
+<div class="line total"><span style="color:#111">Total</span><b class="price" id="sumTotal">$100</b></div>
+<div class="delivery"><div class="ic">📦 🏍️ 🏠</div><b style="display:block;margin-top:9px">Packing → Shipped → Delivered Tomorrow</b></div>
+<p class="note">Battery, charger and tool kit included.</p></aside>
+</div></div></section>
+
+<footer><div class="wrap"><img class="logo" src="logo.png">
+<p style="margin-top:15px;font-weight:800;color:#128C4B"><img class="wi" src="https://cdn.simpleicons.org/whatsapp/128C4B"><span>+1 334 789 0592</span></p>
+<p style="color:#666;margin-top:8px">Email: kivobikes@gmail.com</p>
+<p style="margin-top:12px"><a href="https://www.tiktok.com/@kivobikes" target="_blank" style="font-weight:900">TikTok @kivobikes</a></p>
+<p style="color:#999;font-size:14px;margin-top:18px">&copy; 2026 KIVOBIKES - kivobikes.com</p></div></footer>
+
+<script>
+const BIKES={lightbee:{name:"Surron Light Bee X",img:"lightbee.jpg"},ultrabee:{name:"Surron Ultra Bee",img:"ultrabee.jpg"},stormbee:{name:"Surron Storm Bee",img:"stormbee.jpg"}};
+const $=id=>document.getElementById(id);
+for(let i=0;i<24;i++)$("lights").appendChild(document.createElement("i"));
+const start=new URLSearchParams(location.search).get("bike");if(BIKES[start])$("bike").value=start;
+function update(){const b=BIKES[$("bike").value];$("bikeImg").src=b.img;$("sumBike").textContent=b.name;$("sumColour").textContent=$("colour").value;$("sumQty").textContent=$("qty").value;$("sumTotal").textContent="$"+(100*Number($("qty").value));}
+["bike","colour","qty"].forEach(id=>$(id).addEventListener("change",update));update();
+function toggleMenu(){$("drawer").classList.toggle("show")}
+$("orderForm").addEventListener("submit",async e=>{e.preventDefault();
+const btn=$("payBtn");btn.disabled=true;btn.textContent="Sending order...";
+const b=BIKES[$("bike").value],total=100*Number($("qty").value);
+const order={bike:b.name,colour:$("colour").value,qty:$("qty").value,total:"$"+total,name:$("name").value.trim(),phone:$("phone").value.trim(),email:$("email").value.trim(),country:$("country").value.trim(),city:$("city").value.trim(),address:$("address").value.trim(),note:$("note").value.trim()};
+try{await fetch("/api/notify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(order)});}catch(err){}
+const msg="Hello KIVOBIKES, I want to order:\n\nBike: "+order.bike+"\nColour: "+order.colour+"\nQuantity: "+order.qty+"\nTotal: "+order.total+"\n\nName: "+order.name+"\nWhatsApp: "+order.phone+"\nEmail: "+(order.email||"-")+"\nCountry: "+order.country+"\nCity: "+order.city+"\nAddress: "+order.address+"\nNote: "+(order.note||"-")+"\n\nPlease send payment details.";
+window.location.href="https://wa.me/13347890592?text="+encodeURIComponent(msg);});
+</script></body></html>
